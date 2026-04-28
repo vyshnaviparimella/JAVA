@@ -39,7 +39,7 @@ A console-based Password Strength Checker built using Core Java that enforces co
 ### FOLDER STRUCTURE
 
 ```
-JAVA-2/
+Password Validator/
 ├── PasswordValidator.class
 ├── PasswordValidator.java
 └── README.md
